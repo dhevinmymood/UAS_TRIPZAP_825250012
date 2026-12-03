@@ -1,0 +1,35 @@
+/* ===== Tombol chat (kiri bawah) ===== */
+.chat-fab {
+  position: fixed; left: 20px; bottom: 20px; z-index: 900;
+  width: 46px; height: 46px; border-radius: 50%; border: 0;
+  background: #4f46e5; color: #fff; font-size: 18px;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.45);
+  transition: transform 0.3s;
+}
+.chat-fab:hover { transform: translateY(-3px) scale(1.06); }
+
+/* Notifikasi pesan terkirim */
+.chat-sent { position: fixed; left: 20px; bottom: 80px; z-index: 1060; margin: 0; font-size: 13px; }
+
+/* ===== Tombol scroll up / down (kanan bawah) ===== */
+.scroll-btns {
+  position: fixed; right: 20px; bottom: 20px; z-index: 900;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.scroll-btn {
+  width: 40px; height: 40px; border-radius: 50%; border: 0;
+  background: #212529; color: #fff; font-size: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, background 0.3s;
+}
+.scroll-btn:hover { 
+  background: var(--blue); 
+  transform: translateY(-3px); 
+}
+
+#chatModal .modal-title {
+  font-family: "Work Sans", sans-serif;
+  color: grey;
+}
+
+
